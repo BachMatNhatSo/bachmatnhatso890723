@@ -1,0 +1,6 @@
+{
+  "name": "Bách Mật Sáng Thế Giả - 87 ver 1.7",
+  "description": "src: -Đánh dấu NPC yêu thích, xóa NPC k cần\n- thêm lĩnh hội kỹ năng thủ công\n- thêm ngôi mà cách AI tạo ra thông tin, thêm phương pháp học kỹ năng từ truyện\n- thêm kỹ năng và sửa cốt truyện , thêm giới hạn token  output 24k\n- thêm kỹ năng và sửa cốt truyện\n- fix xong status, dùng thuần văn bản xong chuyển về json\n-pnduynhan thêm đếm request\n- đã có thuộc tính động cho pc và NPC\n- đặt hạn chế token suy nghĩ và output\n- các thuộc tính tồn tại theo lượt và tiến hóa",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
